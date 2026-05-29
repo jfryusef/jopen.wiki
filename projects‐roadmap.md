@@ -1,5 +1,5 @@
 - [x] jopen
-- [ ] x230
-- [ ] msi
-- [ ] t490
+- [x] kalaantar
+- [ ] heshmat
+- [ ] sartip
 - [ ] nvim
