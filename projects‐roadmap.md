@@ -2,4 +2,4 @@
 - [x] kalaantar
 - [ ] heshmat
 - [ ] sartip
-- [ ] nvim
+- [ ] envi
